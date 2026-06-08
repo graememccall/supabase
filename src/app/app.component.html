@@ -1,0 +1,11 @@
+<div class="todo-page">
+  <header>
+    <h1>Todo List</h1>
+  </header>
+
+  <main>
+    <ul>
+      <li *ngFor="let todo of todos">{{ todo.task_name }}</li>
+    </ul>
+  </main>
+</div>
